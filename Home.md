@@ -26,6 +26,6 @@
 
 ## 命令与端口约定
 
-- 本地命令统一走 Makefile 目标（`make help` 查看全部）：演示用 `make demo-up` / `demo-check` / `demo-down`；前台运行用 `make run-server` / `make run-client`（`SERVER_CONFIG` / `CLIENT_CONFIG` 指定配置）。
+- 本地命令统一走 Makefile 目标（`make help` 查看全部）：一条命令演示用 `make demo`（= `demo-up` + `demo-check`）；分步用 `make demo-up` / `demo-check` / `demo-down`；前台运行用 `make run-server` / `make run-client`（`SERVER_CONFIG` / `CLIENT_CONFIG` 指定配置）。
 - `demo-*` 对应 `configs/local/`（客户端 18080 / 11080 / 1053 / 19100，节点 18443-18445）；本 Wiki 的运维示例对应 `configs/example-*.yaml`（客户端 8080 / 1080 / 9100，服务端 8443 / 9200）。
 - 引用具体值时以仓库 `configs/` 目录为准——那是唯一事实源；示例中的域名、IP、凭据均为占位值。
